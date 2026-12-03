@@ -35,7 +35,7 @@ export default function ServicePage({ slug }: { slug?: string }) {
               <div className="service-hero-copy">
                 <p className="service-kicker"><span>OUR SERVICES</span><span>{service.n} / 09</span></p>
                 <h1>{service.title}</h1>
-                <p className="service-intro">{service.line}</p>
+                <p className={`service-intro${service.slug === 'video-production' ? ' service-intro-featured' : ''}`}>{service.line}</p>
                 <div className="service-hero-actions">
                   <button className="pill solid" type="button" onClick={openModal}>Let&rsquo;s talk about your project <span aria-hidden="true">→</span></button>
                   <Link to="/" state={{ scrollTo: 'services' }}>Explore all services <span aria-hidden="true">↓</span></Link>
