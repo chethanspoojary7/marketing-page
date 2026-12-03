@@ -41,7 +41,7 @@ export default function Home() {
                 aria-label={`${s.title}: ${s.line}`}
               >
                 <span className="svc-card-default">
-                  <img src={imgUrl(s.img)} alt="" loading="lazy" decoding="async" />
+                  <img src={imgUrl(s.img)} alt="" width={1920} height={1280} loading="lazy" decoding="async" />
                   <span className="svc-card-shade" aria-hidden="true" />
                   <span className="svc-card-meta">
                     {s.event ? <span className="tag">Premium Service</span> : <span>{s.n} / 09</span>}

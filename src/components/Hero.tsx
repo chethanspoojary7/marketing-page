@@ -452,14 +452,22 @@ export default function Hero() {
         <div id="rule2" ref={rule2Ref}></div>
         <canvas id="gl" ref={canvasRef} aria-hidden="true"></canvas>
         <nav className="hero-mobile-gallery" ref={galleryRef} aria-label="Explore our services" aria-hidden="true" inert>
-          {SERVICES.map((service) => (
+          {SERVICES.map((service, index) => (
             <Link
               className="hero-mobile-card"
               to={service.path}
               key={service.slug}
               aria-label={`Explore ${service.title}`}
             >
-              <img src={imgUrl(service.img)} alt="" loading="eager" decoding="async" />
+              <img
+                src={imgUrl(service.img)}
+                alt=""
+                width={1920}
+                height={1280}
+                loading="eager"
+                fetchPriority={index === 0 ? 'high' : 'auto'}
+                decoding="async"
+              />
               <span className="hero-mobile-card-shade" aria-hidden="true" />
               <span className="hero-mobile-card-content">
                 <strong>{service.title}</strong>

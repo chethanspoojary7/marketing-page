@@ -42,7 +42,15 @@ export default function ServicePage({ slug }: { slug?: string }) {
                 </div>
               </div>
               <figure className="service-visual">
-                <img src={imgUrl(service.img)} alt={service.title} fetchPriority="high" decoding="async" />
+                <img
+                  src={imgUrl(service.img)}
+                  alt={service.title}
+                  width={1920}
+                  height={1280}
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
+                />
                 <figcaption><span>THE FLASH</span><span>{service.n} — 09</span></figcaption>
               </figure>
             </div>
@@ -116,7 +124,7 @@ export default function ServicePage({ slug }: { slug?: string }) {
             <div className="service-related-grid">
               {others.map((item) => (
                 <Link className="service-related-card" to={item.path} key={item.slug}>
-                  <img src={imgUrl(item.img)} alt="" loading="lazy" decoding="async" />
+                  <img src={imgUrl(item.img)} alt="" width={1920} height={1280} loading="lazy" decoding="async" />
                   <div><span>{item.n} / 09</span><h3>{item.title}</h3><span className="service-card-arrow" aria-hidden="true">↗</span></div>
                 </Link>
               ))}
