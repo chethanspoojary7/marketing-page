@@ -103,9 +103,9 @@ section.block{padding:110px 0;border-top:1px solid var(--line);background:radial
 .site-footer-logo svg{width:24px;height:24px;color:var(--flash)}
 .site-footer-brand>p,.site-footer-newsletter>p{margin-top:16px;color:var(--mid);font-size:13px;line-height:1.6}
 .site-footer-sitemap{display:grid;grid-template-columns:minmax(110px,.7fr) minmax(200px,1.3fr);gap:28px}
-.site-footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.site-footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 .site-footer-column h2,.site-footer-newsletter h2{margin-bottom:6px;font-size:13px;font-weight:600}
-.site-footer-column a{display:flex;min-height:44px;align-items:center;color:var(--mid);font-size:12.5px;line-height:1.4;text-decoration:none;transition:color .2s}
+.site-footer-column a{display:flex;min-height:36px;align-items:center;color:var(--mid);font-size:12.5px;line-height:1.4;text-decoration:none;transition:color .2s}
 .site-footer-column a:hover{color:var(--flash)}
 .site-footer-newsletter>p{margin-top:8px}
 .site-footer-newsletter form fieldset{display:flex;gap:8px;width:100%;margin-top:18px}
@@ -461,7 +461,7 @@ section.block{padding:110px 0;border-top:1px solid var(--line);background:radial
   .site-footer{padding:42px 0 20px}
   .site-footer-main{grid-template-columns:1fr;gap:32px;padding-bottom:30px}
   .site-footer-sitemap{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-  .site-footer-column{gap:9px}
+  .site-footer-column{gap:6px}
   .site-footer-bottom{align-items:flex-start;flex-direction:column;gap:12px}
   .site-footer-meta{width:100%;justify-content:space-between}
 
